@@ -4,8 +4,8 @@ Phased plan to ship `qjc-office/loop-forge` as a public, world-usable Claude Cod
 plugin. Read alongside `DESIGN.md` (architecture/decisions). **Do not commit/push/
 publish** — write to the working tree only; a human commits and posts.
 
-Source of truth for the porting work: the internal Korean skill at
-`~/qjc-office/dotclaude/skills/loop-forge` (SKILL.md + references/** + tools/**).
+Source of truth for the porting work: the internal Korean-language skill of the same
+design (SKILL.md + references/** + tools/**).
 
 **Non-negotiable invariants (every phase must preserve):**
 - 5 archetypes only (Batch/Pipeline/Refine/Watch/Explore) — no 6th.

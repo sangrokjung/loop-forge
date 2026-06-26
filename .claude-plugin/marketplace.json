@@ -1,0 +1,33 @@
+{
+  "name": "loop-forge",
+  "owner": {
+    "name": "Quantum Jump Club",
+    "url": "https://github.com/qjc-office"
+  },
+  "metadata": {
+    "description": "Turn a one-line description of a repetitive task into a reusable, self-guarding Claude Code slash command.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "loop-forge",
+      "source": "./",
+      "description": "Diagnose a repetitive task into one of 5 loop shapes (Batch/Pipeline/Refine/Watch/Explore), interview for the blanks, and auto-inject an independent verifier (maker ≠ checker) and a hardstop, then stamp it as a reusable slash command.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Quantum Jump Club",
+        "url": "https://github.com/qjc-office"
+      },
+      "homepage": "https://github.com/qjc-office/loop-forge",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "claude-code",
+        "loop",
+        "automation",
+        "agents",
+        "skills"
+      ]
+    }
+  ]
+}

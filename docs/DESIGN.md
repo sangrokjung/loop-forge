@@ -8,8 +8,8 @@
 > stamps it as a `/command` they can reuse forever.
 
 This document is the architecture/decision record for making loop-forge a public,
-world-usable Claude Code plugin. It is the English-language successor to the
-internal Korean skill at `~/qjc-office/dotclaude/skills/loop-forge`.
+world-usable Claude Code plugin. It is the English-language successor to an
+internal Korean-language skill of the same design.
 
 ---
 
@@ -464,7 +464,7 @@ Contents:
 
 ## 14. Mapping — original Korean skill → public English plugin
 
-| Original (`dotclaude/skills/loop-forge`) | Public (`qjc-office/loop-forge`) | Change |
+| Original (internal Korean skill) | Public (`qjc-office/loop-forge`) | Change |
 |---|---|---|
 | `SKILL.md` (Korean, `/루프`) | `skills/loop-forge/SKILL.md` (English) + `commands/loop-forge.md` | translate; add language-detection + render-in-user-language rules; `/loop-forge` (alias `/loop`) |
 | `references/classifier.md` (Korean) | English | translate; emphasize LLM-final/language-agnostic |
