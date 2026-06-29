@@ -451,7 +451,7 @@ Contents:
 4. **Self-marketplace.** The repo ships its own `marketplace.json` so
    `/plugin marketplace add sangrokjung/loop-forge` works without a separate
    marketplace repo.
-5. **Org/repo names.** GitHub org `qjc-office`, repo `loop-forge`, default branch
+5. **Org/repo names.** GitHub org `sangrokjung`, repo `loop-forge`, default branch
    `main`. README/links use `https://github.com/sangrokjung/loop-forge`.
 6. **No commits.** Deliverables are written to the working tree only; committing/
    pushing/publishing is left to a human (this also satisfies "no auto external
