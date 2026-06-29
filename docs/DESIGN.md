@@ -17,7 +17,7 @@ internal Korean-language skill of the same design.
 
 These were decided before design and are treated as constraints, not options:
 
-- **Public repo** `qjc-office/loop-forge`, **MIT** license.
+- **Public repo** `sangrokjung/loop-forge`, **MIT** license.
 - **English-primary assets + runtime multilingual**: every file in the repo is
   English; at runtime the LLM interviews the user and writes the stamped command's
   prose in the **user's own language**.
@@ -359,7 +359,7 @@ loop-forge/
 ### 9.2 Discovery mechanism (three layers)
 1. **Marketplace install** (primary). The repo is *its own marketplace*: it ships
    `.claude-plugin/marketplace.json` listing the `loop-forge` plugin (source `.`).
-   Users run `/plugin marketplace add qjc-office/loop-forge` then
+   Users run `/plugin marketplace add sangrokjung/loop-forge` then
    `/plugin install loop-forge@loop-forge`.
 2. **Skill auto-activation.** `skills/loop-forge/SKILL.md`'s English `description`
    carries the trigger phrases (e.g. "make this repeatable", "automate this",
@@ -383,8 +383,8 @@ cleanly") implies autonomous/self-pacing loops, which conflicts with the
 
 | Path | Steps | Audience |
 |---|---|---|
-| **Marketplace (recommended)** | `/plugin marketplace add qjc-office/loop-forge` → `/plugin install loop-forge@loop-forge` | most users |
-| **Manual git (GitHub raw / clone)** | `git clone https://github.com/qjc-office/loop-forge` → `/plugin marketplace add ./loop-forge` (local path), or copy `skills/loop-forge` → `~/.claude/skills/` and `commands/loop-forge.md` → `~/.claude/commands/` | users avoiding the marketplace flow / air-gapped |
+| **Marketplace (recommended)** | `/plugin marketplace add sangrokjung/loop-forge` → `/plugin install loop-forge@loop-forge` | most users |
+| **Manual git (GitHub raw / clone)** | `git clone https://github.com/sangrokjung/loop-forge` → `/plugin marketplace add ./loop-forge` (local path), or copy `skills/loop-forge` → `~/.claude/skills/` and `commands/loop-forge.md` → `~/.claude/commands/` | users avoiding the marketplace flow / air-gapped |
 
 Both paths are documented in the README. The manual path makes the plugin usable
 even without the marketplace UI (copy the skill + command into `~/.claude`).
@@ -449,10 +449,10 @@ Contents:
 3. **`registry.external_gate` enum added** to make the Watch safety gate
    language-independent (§5.2). This is a schema + check_safety change.
 4. **Self-marketplace.** The repo ships its own `marketplace.json` so
-   `/plugin marketplace add qjc-office/loop-forge` works without a separate
+   `/plugin marketplace add sangrokjung/loop-forge` works without a separate
    marketplace repo.
 5. **Org/repo names.** GitHub org `qjc-office`, repo `loop-forge`, default branch
-   `main`. README/links use `https://github.com/qjc-office/loop-forge`.
+   `main`. README/links use `https://github.com/sangrokjung/loop-forge`.
 6. **No commits.** Deliverables are written to the working tree only; committing/
    pushing/publishing is left to a human (this also satisfies "no auto external
    publishing" for the launch itself).
@@ -464,7 +464,7 @@ Contents:
 
 ## 14. Mapping — original Korean skill → public English plugin
 
-| Original (internal Korean skill) | Public (`qjc-office/loop-forge`) | Change |
+| Original (internal Korean skill) | Public (`sangrokjung/loop-forge`) | Change |
 |---|---|---|
 | `SKILL.md` (Korean, `/루프`) | `skills/loop-forge/SKILL.md` (English) + `commands/loop-forge.md` | translate; add language-detection + render-in-user-language rules; `/loop-forge` (alias `/loop`) |
 | `references/classifier.md` (Korean) | English | translate; emphasize LLM-final/language-agnostic |

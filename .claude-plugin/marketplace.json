@@ -2,7 +2,7 @@
   "name": "loop-forge",
   "owner": {
     "name": "Quantum Jump Club",
-    "url": "https://github.com/qjc-office"
+    "url": "https://github.com/sangrokjung"
   },
   "metadata": {
     "description": "Turn a one-line description of a repetitive task into a reusable, self-guarding Claude Code slash command.",
@@ -16,9 +16,9 @@
       "version": "0.1.0",
       "author": {
         "name": "Quantum Jump Club",
-        "url": "https://github.com/qjc-office"
+        "url": "https://github.com/sangrokjung"
       },
-      "homepage": "https://github.com/qjc-office/loop-forge",
+      "homepage": "https://github.com/sangrokjung/loop-forge",
       "license": "MIT",
       "category": "productivity",
       "keywords": [

@@ -7,7 +7,7 @@
 > the tone to fit, and posts by hand. Nothing here is auto-posted, cross-posted, or
 > queued. (See `docs/DESIGN.md` §12 and §0.)
 
-**Repo:** https://github.com/qjc-office/loop-forge — Claude Code plugin, **MIT**, open source.
+**Repo:** https://github.com/sangrokjung/loop-forge — Claude Code plugin, **MIT**, open source.
 **Hero image to attach (all posts that allow an image):** `assets/images/hero.png`
 **Secondary image (optional, for image-friendly subs):** `assets/images/archetypes.png`
 
@@ -126,13 +126,13 @@ the repo is English; there's no per-language copy.
 **Install** (one line, in a Claude Code session):
 
 ```
-/plugin marketplace add qjc-office/loop-forge
+/plugin marketplace add sangrokjung/loop-forge
 /plugin install loop-forge@loop-forge
 ```
 
 Then: `/loop "summarize 100 reviews"`
 
-**It's MIT-licensed and fully open source:** https://github.com/qjc-office/loop-forge
+**It's MIT-licensed and fully open source:** https://github.com/sangrokjung/loop-forge
 
 I built this to scratch my own itch and I'm sure there are rough edges — honest
 feedback, bug reports, and "this loop shape doesn't fit my case" examples are very
@@ -209,7 +209,7 @@ Run through this **every time**, per subreddit:
 - [ ] **Be available to reply** for the first few hours; pre-staged FAQ answers (§4)
       ready. Engagement is what most subs' self-promo rules actually require.
 - [ ] **No inflated claims / fake metrics / clickbait.** Value stated plainly.
-- [ ] **MIT + open-source link present and correct:** `https://github.com/qjc-office/loop-forge`.
+- [ ] **MIT + open-source link present and correct:** `https://github.com/sangrokjung/loop-forge`.
 - [ ] After posting: monitor for rule-removal; if removed, message mods politely rather
       than reposting.
 

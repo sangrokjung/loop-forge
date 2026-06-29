@@ -4,10 +4,10 @@
   "description": "Forge resilient autonomous loops for Claude Code — guarded iterative agent runs that self-pace and stop cleanly.",
   "author": {
     "name": "Quantum Jump Club",
-    "url": "https://github.com/qjc-office"
+    "url": "https://github.com/sangrokjung"
   },
-  "homepage": "https://github.com/qjc-office/loop-forge",
-  "repository": "https://github.com/qjc-office/loop-forge",
+  "homepage": "https://github.com/sangrokjung/loop-forge",
+  "repository": "https://github.com/sangrokjung/loop-forge",
   "license": "MIT",
   "keywords": [
     "claude-code",

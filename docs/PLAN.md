@@ -1,6 +1,6 @@
 # loop-forge — Implementation Plan
 
-Phased plan to ship `qjc-office/loop-forge` as a public, world-usable Claude Code
+Phased plan to ship `sangrokjung/loop-forge` as a public, world-usable Claude Code
 plugin. Read alongside `DESIGN.md` (architecture/decisions). **Do not commit/push/
 publish** — write to the working tree only; a human commits and posts.
 
@@ -28,7 +28,7 @@ phases.
 - [ ] Lock renderer decision: second output is the harness-agnostic **Portable
       Prompt** (Codex generalized); Claude Code command is primary.
 - [ ] Lock names: command `/loop-forge` (alias `/loop`); skill `loop-forge`;
-      repo `qjc-office/loop-forge`; branch `main`.
+      repo `sangrokjung/loop-forge`; branch `main`.
 
 **Done when:** decisions above are reflected as TODO anchors in this plan; no
 surprises remain for later phases.

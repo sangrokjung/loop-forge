@@ -5,8 +5,8 @@
 ![LOOP-FORGE](assets/images/hero.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](https://github.com/qjc-office/loop-forge)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/qjc-office/loop-forge/pulls)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757.svg)](https://github.com/sangrokjung/loop-forge)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/sangrokjung/loop-forge/pulls)
 
 ---
 
@@ -93,14 +93,14 @@ loop-forge is a Claude Code plugin (`.claude-plugin/plugin.json`, name `loop-for
 **Marketplace (recommended)** — in a Claude Code session:
 
 ```
-/plugin marketplace add qjc-office/loop-forge
+/plugin marketplace add sangrokjung/loop-forge
 /plugin install loop-forge@loop-forge
 ```
 
 **Manual** — clone and add the local path, or copy the assets into `~/.claude`:
 
 ```
-git clone https://github.com/qjc-office/loop-forge
+git clone https://github.com/sangrokjung/loop-forge
 # then, in a Claude Code session:
 /plugin marketplace add ./loop-forge
 
